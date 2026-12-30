@@ -94,6 +94,33 @@ validity|Internal / external validity|Giá trị nội tại / ngoại tại|内
 rct|Randomized controlled trial|Thử nghiệm ngẫu nhiên có đối chứng|随机对照试验|phi|Gán ngẫu nhiên để cân bằng nhiễu giữa các nhóm.||Báo cáo theo CONSORT.|Loại người sau phân nhóm làm mất ngẫu nhiên.|Fisher (1935); CONSORT
 sampling|Sampling methods|Phương pháp chọn mẫu|抽样方法|phi|Chọn mẫu xác suất hoặc phi xác suất từ tổng thể.|||Suy rộng từ mẫu thuận tiện.|Cochran (1977)
 prereg|Preregistration|Đăng ký trước|预注册|phi|Công bố giả thuyết và kế hoạch phân tích trước khi xem dữ liệu.||OSF, AsPredicted.|Đổi giả thuyết sau khi thấy kết quả (HARKing).|Nosek et al. (2018), PNAS
+kmo|Kaiser-Meyer-Olkin|Chỉ số KMO|KMO检验|sem|Mức phù hợp của dữ liệu cho phân tích nhân tố.||≥ 0,60 tối thiểu; ≥ 0,80 tốt.|KMO cao không bảo đảm cấu trúc nhân tố đúng.|Kaiser (1974), Psychometrika
+parallel|Parallel analysis|Phân tích song song|平行分析|sem|Chọn số nhân tố bằng cách so trị riêng với dữ liệu ngẫu nhiên.||Giữ nhân tố có trị riêng lớn hơn dữ liệu ngẫu nhiên.|Quy tắc eigenvalue > 1 thường giữ thừa nhân tố.|Horn (1965), Psychometrika
+loading|Factor loading|Hệ số tải nhân tố|因子载荷|sem|Độ mạnh quan hệ giữa chỉ báo và nhân tố.||≥ 0,708 (PLS-SEM); EFA thường xem từ 0,40.|Xoá biến máy móc theo ngưỡng.|Hair et al. (2022)
+fornell|Fornell-Larcker criterion|Tiêu chí Fornell-Larcker|Fornell-Larcker准则|sem|Căn bậc hai AVE lớn hơn tương quan với khái niệm khác.|√AVEᵢ > |rᵢⱼ||Đạt trên mọi cặp.|Kém nhạy khi tải các chỉ báo gần bằng nhau.|Fornell & Larcker (1981), JMR
+r2|Coefficient of determination|Hệ số xác định R²|决定系数|eco|Tỷ lệ phương sai biến phụ thuộc được mô hình giải thích.|R² = 1 − SSE/SST|Đọc theo chuẩn của lĩnh vực.|Chạy theo R² cao bằng cách thêm biến.|Wooldridge (2019)
+f2|Effect size f²|Cỡ tác động f²|f²效应量|stat|Đóng góp của một biến dự báo vào R².|f² = (R²ᵢ − R²ₑ)/(1 − R²ᵢ)|0,02 nhỏ; 0,15 vừa; 0,35 lớn.|Tác động điều tiết thường rất nhỏ so với thang này.|Cohen (1988)
+q2|Stone-Geisser Q²|Chỉ số dự báo Q²|Q²预测相关性|sem|Khả năng dự báo của mô hình bằng kỹ thuật blindfolding.||Q² > 0.|Không thay cho kiểm tra ngoài mẫu như PLSpredict.|Stone (1974); Geisser (1975)
+robustse|Cluster-robust standard errors|Sai số chuẩn theo cụm|聚类稳健标准误|eco|Sai số chuẩn cho phép phụ thuộc trong cùng cụm.||Cần đủ số cụm.|Ít cụm làm kiểm định quá lạc quan.|Cameron & Miller (2015), JHR
+heckman|Heckman selection|Hiệu chỉnh chọn mẫu Heckman|Heckman选择模型|eco|Sửa chệch do mẫu được chọn không ngẫu nhiên.|λ = φ(Zγ)/Φ(Zγ)|Cần biến loại trừ ở phương trình chọn.|Không có biến loại trừ thì dễ đa cộng tuyến.|Heckman (1979), Econometrica
+logit|Logistic regression|Hồi quy logistic|逻辑回归|eco|Mô hình cho biến phụ thuộc nhị phân.|ln[p/(1−p)] = Xβ|Báo cáo tác động biên bên cạnh odds ratio.|Đọc odds ratio như tỷ số rủi ro.|Hosmer et al. (2013)
+ardl|ARDL bounds test|Kiểm định đường bao ARDL|ARDL边界检验|eco|Kiểm tra quan hệ dài hạn khi các chuỗi I(0) hoặc I(1).||So F với cận dưới và cận trên.|Không dùng khi có chuỗi I(2).|Pesaran, Shin & Smith (2001)
+granger|Granger causality|Nhân quả Granger|格兰杰因果|eco|Quá khứ của X giúp dự báo Y.||Phụ thuộc số độ trễ.|Đây là khả năng dự báo, không phải nhân quả cấu trúc.|Granger (1969), Econometrica
+ittanalysis|Intention-to-treat|Phân tích theo ý định xử lý|意向性分析|phi|Phân tích theo nhóm được gán, bất kể có tuân thủ không.||Báo cáo kèm mức tuân thủ.|Chỉ phân tích người tuân thủ làm mất cân bằng ngẫu nhiên.|CONSORT
+manip|Manipulation check|Kiểm tra thao tác|操纵检验|phi|Xác nhận thao tác thực sự thay đổi biến dự định.||Khác biệt rõ giữa các nhóm.|Câu hỏi kiểm tra có thể gợi ý giả thuyết.|Perdue & Summers (1986), JMR
+screening|Screening|Sàng lọc tài liệu|文献筛选|slr|Đánh giá bản ghi theo tiêu chí qua tiêu đề, tóm tắt rồi toàn văn.||Nên có hai người độc lập.|Sửa tiêu chí giữa chừng mà không báo cáo.|Page et al. (2021)
+grey|Grey literature|Tài liệu xám|灰色文献|slr|Tài liệu ngoài xuất bản thương mại: báo cáo, luận án, kỷ yếu.||Nêu rõ có đưa vào hay không.|Loại bỏ làm tăng thiên lệch công bố.|Adams et al. (2017), IJMR
+i2|I² heterogeneity|Chỉ số dị biệt I²|I²异质性|slr|Tỷ lệ biến thiên giữa nghiên cứu không do ngẫu nhiên lấy mẫu.|I² = max(0,(Q−df)/Q)|25/50/75% thường gọi thấp, vừa, cao.|I² không cho biết độ lớn dị biệt tuyệt đối.|Higgins et al. (2003), BMJ
+coding|Qualitative coding|Mã hoá định tính|质性编码|qual|Gắn nhãn đoạn dữ liệu để tổ chức và phân tích.||Lưu codebook và nhật ký quyết định.|Đếm mã thay cho diễn giải.|Saldaña (2021)
+triangulation|Triangulation|Tam giác đạc|三角验证|qual|Đối chiếu nhiều nguồn, phương pháp hoặc người phân tích.||Nêu rõ loại tam giác đạc.|Coi kết quả khác nhau là lỗi.|Denzin (1978)
+memberchecking|Member checking|Kiểm tra lại với người tham gia|成员核查|qual|Đưa diễn giải cho người tham gia phản hồi.||Mô tả đã gửi gì và xử lý ra sao.|Coi đồng ý là bằng chứng đúng.|Lincoln & Guba (1985)
+reflexivity|Reflexivity|Tính phản thân|反身性|qual|Xem xét ảnh hưởng của người nghiên cứu lên dữ liệu và diễn giải.||Viết cụ thể, gắn với quyết định.|Một đoạn tiểu sử chung chung.|Finlay (2002)
+ontology|Ontology|Bản thể luận|本体论|phi|Giả định về bản chất thực tại.||||Burrell & Morgan (1979)
+epistemology|Epistemology|Nhận thức luận|认识论|phi|Giả định về cách tri thức được tạo ra và biện minh.||||Crotty (1998)
+harking|HARKing|Đặt giả thuyết sau khi biết kết quả|事后假设|phi|Trình bày giả thuyết hậu nghiệm như giả thuyết tiên nghiệm.||Tách rõ phân tích khẳng định và khám phá.|Làm sai tỷ lệ dương tính giả.|Kerr (1998), PSPR
+phacking|p-hacking|Săn giá trị p|P值操纵|stat|Thử nhiều cách phân tích đến khi đạt ý nghĩa.||Đăng ký trước, báo cáo mọi phân tích.|p sát 0,05 hàng loạt gây nghi ngờ.|Simmons et al. (2011), Psychological Science
+normality|Normality|Phân phối chuẩn|正态性|stat|Giả định về phân phối của phần dư hoặc biến.||Xem Q-Q plot cùng skew, kurtosis.|Mẫu lớn làm kiểm định chuẩn luôn bác bỏ.|Kline (2016)
+outlier|Outliers|Giá trị ngoại lai|异常值|stat|Quan sát khác xa phần còn lại.||Cook's D, Mahalanobis, |z| > 3.|Xoá ngoại lai để đạt kết quả mong muốn.|Aguinis et al. (2013), ORM
 `.trim().split('\n').map(l=>{
  // công thức có thể chứa "|" nên tách từ hai đầu
  const p=l.split('|'),head=p.slice(0,6),tail=p.slice(-3);
@@ -130,6 +157,470 @@ const BOOKS=["Creswell & Creswell — Research Design","Wooldridge — Introduct
 const AITOOLS=[["Elicit","https://elicit.com","Tìm và trích xuất bài báo"],["Consensus","https://consensus.app","Hỏi đáp dựa trên bài báo"],["Semantic Scholar","https://www.semanticscholar.org","Tìm kiếm học thuật"],["ResearchRabbit","https://www.researchrabbit.ai","Bản đồ trích dẫn"],["Connected Papers","https://www.connectedpapers.com","Đồ thị bài liên quan"],["Litmaps","https://www.litmaps.com","Theo dõi tài liệu"],["scite","https://scite.ai","Ngữ cảnh trích dẫn"],["ASReview","https://asreview.nl","Sàng lọc chủ động, mã mở"],["Rayyan","https://www.rayyan.ai","Sàng lọc cho SLR"],["Zotero","https://www.zotero.org","Quản lý trích dẫn"],["OpenAlex","https://openalex.org","Dữ liệu thư mục mở"],["VOSviewer","https://www.vosviewer.com","Bản đồ trắc lượng"],["Bibliometrix","https://www.bibliometrix.org","Trắc lượng trong R"],["JASP","https://jasp-stats.org","Thống kê miễn phí"],["jamovi","https://www.jamovi.org","Thống kê miễn phí"],["NotebookLM","https://notebooklm.google.com","Hỏi đáp trên tài liệu của bạn"]];
 
 const PROMPTS=[["Chỉ dùng tài liệu đã đưa","Chỉ trả lời dựa trên văn bản tôi dán bên dưới. Nếu không có thông tin, viết 'không có trong tài liệu'."],["Không bịa trích dẫn","Không tạo tài liệu tham khảo. Nếu cần nguồn, chỉ nêu từ khoá để tôi tự tìm."],["Trích nguyên văn để đối chiếu","Với mỗi kết luận, chỉ ra đoạn và số trang trong tài liệu làm căn cứ."],["Phản biện khắt khe","Đóng vai phản biện tạp chí. Liệt kê 5 điểm yếu lớn nhất về lý thuyết, thiết kế, đo lường, phân tích, kết luận."],["Kiểm tra giả định","Với phương pháp tôi nêu, liệt kê mọi giả định và cách kiểm tra từng giả định."],["Phân mức chắc chắn","Gắn mỗi khẳng định một mức: chắc chắn / cần kiểm chứng / suy đoán."],["Tìm cách giải thích khác","Đưa 3 cách giải thích thay thế cho kết quả này và dữ liệu cần để loại trừ."],["Đối chiếu số liệu","So từng con số trong phần thảo luận với bảng kết quả, liệt kê chỗ lệch."],["Sàng lọc SLR","Áp tiêu chí đưa vào/loại trừ sau cho tóm tắt. Trả: include/exclude/unsure + lý do một câu."],["Biên tập không đổi nghĩa","Sửa ngữ pháp và độ rõ, không thêm ý, số liệu hay trích dẫn; liệt kê thay đổi."]];
+
+// id: [tranh luận, xử lý khi bị phản biện, mẫu câu]
+const DETAIL={
+"cronbach": [
+"Alpha phụ thuộc số biến: thang dài dễ đạt cao dù tương quan giữa biến thấp. Nhiều tác giả khuyên báo cáo kèm omega.",
+"Bổ sung omega, tương quan biến–tổng và kết quả CFA.",
+"Độ tin cậy nhất quán nội tại đạt yêu cầu (α = [..]; ω = [..])."
+],
+"omega": [
+"Ít ràng buộc hơn alpha nhưng phụ thuộc mô hình nhân tố được chọn.",
+"Nêu loại omega (total, hierarchical) và độ phù hợp mô hình.",
+"Hệ số omega total của thang [..] là [..]."
+],
+"cr": [
+"CR dùng trọng số theo tải, thường cao hơn alpha một chút.",
+"Trình bày bảng tải chuẩn hoá để người đọc tính lại được.",
+"Độ tin cậy tổng hợp dao động từ [..] đến [..]."
+],
+"ave": [
+"AVE khá khắt khe; một số thang có CR đạt nhưng AVE dưới 0,50.",
+"Nêu biến tải thấp, lý do giữ hoặc bỏ, và so kết quả hai phương án.",
+"Giá trị hội tụ được hỗ trợ khi mọi AVE ≥ [..]."
+],
+"htmt": [
+"Ngưỡng 0,85 hay 0,90 tuỳ mức gần nhau về khái niệm; nên kèm khoảng tin cậy bootstrap.",
+"Báo cáo khoảng tin cậy HTMT và biện luận khác biệt lý thuyết.",
+"Mọi giá trị HTMT dưới [..], khoảng tin cậy không chứa 1."
+],
+"efa": [
+"Lựa chọn phép trích, phép xoay và số nhân tố ảnh hưởng mạnh đến kết quả.",
+"Nêu rõ từng lựa chọn; dùng phép xoay xiên khi nhân tố có tương quan.",
+"EFA (principal axis factoring, oblimin) cho [..] nhân tố, giải thích [..]% phương sai."
+],
+"cfa": [
+"Ngưỡng phù hợp của Hu và Bentler rút từ mô phỏng, không phải luật cứng.",
+"Báo cáo nhiều chỉ số; chỉ thêm tương quan sai số khi có lý do lý thuyết.",
+"Mô hình đo lường phù hợp: χ²([df]) = [..], CFI = [..], RMSEA = [..], SRMR = [..]."
+],
+"rmsea": [
+"Phạt độ phức tạp nhưng khắt khe với mô hình ít bậc tự do.",
+"Kèm khoảng tin cậy 90% và SRMR.",
+"RMSEA = [..], KTC 90% [..; ..]."
+],
+"cfi": [
+"Phụ thuộc vào mức tương quan chung của dữ liệu.",
+"Đối chiếu cùng TLI và SRMR.",
+"CFI = [..], TLI = [..]."
+],
+"srmr": [
+"Dễ hiểu nhưng nhạy với cỡ mẫu nhỏ.",
+"Xem thêm ma trận phần dư để tìm cặp biến lệch.",
+"SRMR = [..]."
+],
+"cmb": [
+"Mức độ nghiêm trọng của CMB còn được tranh luận, nhưng thiết kế một nguồn một thời điểm luôn bị hỏi.",
+"Tách thời điểm hoặc nguồn đo; dùng biến đánh dấu hoặc nhân tố phương pháp.",
+"Để hạn chế sai lệch phương pháp chung, nghiên cứu [biện pháp thiết kế] và kiểm tra bằng [..]."
+],
+"invariance": [
+"Bất biến hoàn toàn hiếm khi đạt; bất biến một phần thường được chấp nhận nếu báo cáo rõ.",
+"Nêu tham số được thả tự do; với PLS dùng MICOM.",
+"Bất biến [configural/metric/scalar] được hỗ trợ (ΔCFI = [..])."
+],
+"plssem": [
+"Có phê bình đáng kể về chệch ước lượng so với CB-SEM.",
+"Biện minh bằng mục tiêu dự báo hoặc thang cấu tạo, không chỉ bằng cỡ mẫu.",
+"PLS-SEM được chọn vì mục tiêu [dự báo] và mô hình có [..]."
+],
+"formative": [
+"Bỏ một chỉ báo có thể đổi nghĩa khái niệm.",
+"Kiểm tra VIF, trọng số ngoài và phân tích dư thừa.",
+"Các chỉ báo cấu tạo không có đa cộng tuyến đáng kể (VIF ≤ [..])."
+],
+"endogeneity": [
+"Ba nguồn chính: bỏ sót biến, đồng thời (nhân quả ngược), sai số đo; chọn mẫu cũng gây ra.",
+"Nêu nguồn nội sinh cụ thể, rồi chọn IV, FE, DiD hoặc phân tích độ nhạy tương ứng.",
+"Để xử lý nội sinh do [nguồn], nghiên cứu dùng [chiến lược] với giả định [..]."
+],
+"ols": [
+"Hệ số vẫn không chệch khi sai số không chuẩn; vấn đề lớn hơn là ngoại sinh.",
+"Trình bày chẩn đoán giả định và sai số chuẩn vững.",
+"Ước lượng OLS với sai số chuẩn vững cho thấy [..]."
+],
+"vif": [
+"Đa cộng tuyến làm tăng sai số chuẩn, không làm chệch hệ số.",
+"Giải thích nguồn VIF cao; định tâm không đổi kiểm định tương tác.",
+"VIF lớn nhất là [..]."
+],
+"hetero": [
+"Không làm chệch hệ số OLS nhưng làm sai suy luận.",
+"Dùng sai số vững và nêu kết quả có đổi không.",
+"Kiểm định Breusch–Pagan cho p = [..]; báo cáo sai số chuẩn vững."
+],
+"fe": [
+"FE bỏ mọi biến không đổi theo thời gian.",
+"Nêu biến thiên trong đơn vị đủ lớn; thêm tác động cố định thời gian.",
+"Mô hình gồm tác động cố định [đơn vị] và [năm], sai số theo cụm [..]."
+],
+"hausman": [
+"Chọn FE hay RE nên dựa cả trên lập luận, không chỉ kiểm định.",
+"Dùng bản vững hoặc mô hình tương quan ngẫu nhiên Mundlak.",
+"Kiểm định Hausman (χ² = [..], p = [..]) ủng hộ [..]."
+],
+"iv": [
+"Công cụ yếu gây chệch lớn; tính hợp lệ phải biện luận bằng lý thuyết.",
+"Báo cáo tầng 1, F, và kiểm định phù hợp với sai số (ví dụ Anderson–Rubin).",
+"Biến công cụ [Z] liên quan mạnh đến [X] (F = [..])."
+],
+"did": [
+"Kiểm tra xu hướng trước không chứng minh giả định sau can thiệp.",
+"Vẽ biểu đồ event study; dùng ước lượng phù hợp khi xử lý so le.",
+"Ước lượng DiD cho thấy [..]; xu hướng trước xử lý không khác biệt đáng kể."
+],
+"rdd": [
+"Kết quả chỉ đúng quanh ngưỡng.",
+"Kiểm tra mật độ, băng thông khác nhau và biến trước xử lý.",
+"Tại ngưỡng [..], tác động cục bộ ước lượng là [..]."
+],
+"psm": [
+"Một số tác giả khuyên dùng trọng số hoặc ước lượng bền kép thay cho ghép.",
+"Trình bày bảng cân bằng và phân tích độ nhạy Rosenbaum.",
+"Sau ghép, mọi SMD dưới [..]."
+],
+"gmm": [
+"Kết quả nhạy với số công cụ và độ trễ.",
+"Thu gọn công cụ (collapse), báo cáo số công cụ so với số nhóm.",
+"AR(2) p = [..]; Hansen p = [..]; [..] công cụ, [..] nhóm."
+],
+"stationarity": [
+"Phá vỡ cấu trúc làm kiểm định nghiệm đơn vị sai lệch.",
+"Dùng kiểm định cho phép gãy cấu trúc.",
+"ADF và KPSS cho thấy chuỗi dừng ở [bậc]."
+],
+"confounder": [
+"Không phải biến nào tương quan với X và Y cũng là nhiễu.",
+"Vẽ DAG và giải thích từng biến kiểm soát.",
+"Biến kiểm soát được chọn theo sơ đồ nhân quả, gồm [..]."
+],
+"collider": [
+"Chọn mẫu cũng có thể là điều kiện hoá trên collider.",
+"Kiểm tra tiêu chí chọn mẫu và loại biến hậu xử lý.",
+"Nghiên cứu không kiểm soát [..] vì đây là hệ quả của [..]."
+],
+"mediation": [
+"Quy trình bốn bước của Baron và Kenny đã lạc hậu; tác động tổng không cần có ý nghĩa.",
+"Nêu giả định không nhiễu cho M–Y và thiết kế theo thời gian.",
+"Tác động gián tiếp qua [M] là [..], KTC 95% [..; ..]."
+],
+"moderation": [
+"Lực kiểm định cho tương tác thường thấp.",
+"Vẽ độ dốc đơn, báo cáo ΔR² hoặc f².",
+"Tương tác [X×W] có b = [..], p = [..]."
+],
+"jn": [
+"Phù hợp hơn chọn mức W tuỳ ý (±1 SD) khi W liên tục.",
+"Kèm biểu đồ và tỷ lệ mẫu trong mỗi vùng.",
+"Tác động của X có ý nghĩa khi W [> / <] [..]."
+],
+"modmed": [
+"Cần lý thuyết cho đường nào bị điều tiết.",
+"Báo cáo chỉ số trung gian có điều tiết với KTC bootstrap.",
+"Chỉ số trung gian có điều tiết = [..], KTC [..; ..]."
+],
+"pvalue": [
+"Nhiều tạp chí khuyên bỏ cách chia đôi có/không ý nghĩa.",
+"Báo cáo cỡ tác động và khoảng tin cậy.",
+"b = [..], KTC 95% [..; ..], p = [..]."
+],
+"ci": [
+"Khoảng rộng cho thấy thiếu chính xác dù p nhỏ.",
+"Diễn giải cả hai đầu khoảng theo ý nghĩa thực tiễn.",
+"KTC 95% [..; ..]."
+],
+"cohend": [
+"Với đo lặp có nhiều cách tính d khác nhau.",
+"Nêu công thức đã dùng và khoảng tin cậy.",
+"d = [..], KTC 95% [..; ..]."
+],
+"power": [
+"Nên tính trước theo tác động nhỏ nhất đáng quan tâm.",
+"Dùng phân tích độ nhạy thay cho lực hậu nghiệm.",
+"Với α = [..], lực [..] và d = [..], cần n = [..]."
+],
+"type1": [
+"Tỷ lệ thực tế cao hơn α khi có linh hoạt phân tích.",
+"Đăng ký trước và hiệu chỉnh so sánh bội.",
+"Mức ý nghĩa được đặt trước là [..]."
+],
+"type2": [
+"Mẫu nhỏ làm tăng nguy cơ bỏ sót.",
+"Dùng kiểm định tương đương để khẳng định tác động không đáng kể.",
+"Kết quả chưa đủ bằng chứng để kết luận về [..]."
+],
+"anova": [
+"Với thiết kế không cân bằng, loại tổng bình phương làm đổi kết quả.",
+"Nêu loại SS, cỡ tác động và hậu kiểm.",
+"F([df1], [df2]) = [..], p = [..], η²p = [..]."
+],
+"bonferroni": [
+"Định nghĩa “họ kiểm định” là điểm hay tranh cãi.",
+"Nêu trước phạm vi hiệu chỉnh.",
+"p được hiệu chỉnh theo [Holm/FDR] trên [m] kiểm định."
+],
+"missing": [
+"Không thể kiểm định phân biệt MAR với MNAR từ dữ liệu.",
+"Phân tích độ nhạy và mô tả tỷ lệ khuyết từng biến.",
+"Dữ liệu khuyết [..]% được xử lý bằng [FIML/MI]."
+],
+"bootstrap": [
+"Cỡ mẫu rất nhỏ thì bootstrap cũng kém tin cậy.",
+"Nêu số lần lấy mẫu, loại khoảng và seed.",
+"Khoảng tin cậy percentile từ [..] mẫu bootstrap."
+],
+"kappa": [
+"Trọng số cần dùng cho thang thứ bậc; hơn hai người dùng Fleiss hoặc Krippendorff.",
+"Báo cáo cả tỷ lệ đồng thuận thô.",
+"Đồng thuận giữa hai người sàng lọc: κ = [..] ([..]%)."
+],
+"slr": [
+"Khác tổng quan tường thuật ở đề cương và khả năng lặp lại.",
+"Công bố chuỗi tìm kiếm, ngày tìm, tiêu chí và danh sách loại.",
+"Tổng quan thực hiện theo đề cương định trước và báo cáo theo PRISMA 2020."
+],
+"prisma": [
+"Có các mở rộng cho scoping review (PRISMA-ScR) và tìm kiếm (PRISMA-S).",
+"Nộp kèm checklist ghi số trang.",
+"Báo cáo tuân theo PRISMA 2020."
+],
+"pico": [
+"Câu hỏi quản trị hay khám phá thường hợp CIMO, PCC hoặc SPIDER hơn.",
+"Giải thích lý do chọn khung.",
+"Câu hỏi được cấu trúc theo [khung]."
+],
+"meta": [
+"Mô hình tác động cố định hay ngẫu nhiên là lựa chọn về suy luận.",
+"Phân tích điều tiết và loại từng nghiên cứu.",
+"Cỡ tác động gộp [..], KTC [..; ..], I² = [..]%."
+],
+"pubbias": [
+"Bất đối xứng funnel có thể do dị biệt chứ không chỉ do công bố.",
+"Dùng nhiều phương pháp và thận trọng khi kết luận.",
+"Kiểm định Egger p = [..]."
+],
+"biblio": [
+"Kết quả phụ thuộc cơ sở dữ liệu và ngưỡng xuất hiện.",
+"Nêu ngưỡng, thuật toán, cách làm sạch.",
+"Phân tích đồng từ khoá dùng ngưỡng [..] lần."
+],
+"thematic": [
+"Braun và Clarke phân biệt hướng phản thân với hướng dùng codebook và độ tin cậy liên mã.",
+"Chọn một hướng và đánh giá theo tiêu chí của hướng đó.",
+"Dữ liệu được phân tích theo phân tích chủ đề phản thân."
+],
+"grounded": [
+"Các nhánh Glaser, Strauss–Corbin, Charmaz khác nhau.",
+"Nêu nhánh đã theo và minh hoạ chuỗi mã hoá.",
+"Nghiên cứu theo lý thuyết nền kiến tạo (Charmaz)."
+],
+"case": [
+"Mục tiêu là khái quát lý thuyết, không phải thống kê.",
+"Biện minh lựa chọn tình huống theo lý thuyết.",
+"Tình huống được chọn có chủ đích vì [..]."
+],
+"saturation": [
+"Bão hoà mã khác bão hoà ý nghĩa; một số hướng phản thân không dùng khái niệm này.",
+"Mô tả cách theo dõi mã mới qua các phỏng vấn.",
+"Không xuất hiện mã mới đáng kể sau phỏng vấn thứ [..]."
+],
+"trust": [
+"Tiêu chí cần khớp hệ hình.",
+"Đưa ví dụ cụ thể cho từng tiêu chí.",
+"Độ tin cậy được tăng cường qua [..]."
+],
+"phenom": [
+"Hướng mô tả và diễn giải (IPA) có quy trình khác nhau.",
+"Nêu truyền thống triết học và vai trò người nghiên cứu.",
+"Nghiên cứu dùng IPA với [..] người tham gia."
+],
+"positivism": [
+"Hậu thực chứng chấp nhận tri thức có thể sai.",
+"Gắn lập trường với thiết kế và tiêu chí đánh giá.",
+"Nghiên cứu theo lập trường hậu thực chứng."
+],
+"interpretivism": [
+"Không nhằm tìm quy luật phổ quát.",
+"Trình bày bối cảnh dày và tính phản thân.",
+"Lập trường diễn giải luận phù hợp vì [..]."
+],
+"pragmatism": [
+"Thường đi với nghiên cứu hỗn hợp.",
+"Biện luận câu hỏi quyết định phương pháp ra sao.",
+"Lập trường thực dụng được chọn vì [..]."
+],
+"paradigm": [
+"Kuhn dùng từ này với nhiều nghĩa.",
+"Nói rõ giả định bản thể và nhận thức.",
+"Nghiên cứu đặt trong hệ hình [..]."
+],
+"falsification": [
+"Thực tế một kết quả trái thường chưa đủ bác bỏ cả lý thuyết (Duhem–Quine).",
+"Viết giả thuyết có điều kiện bác bỏ rõ ràng.",
+"H1 bị bác bỏ nếu [..]."
+],
+"mixed": [
+"Thiết kế hội tụ, giải thích tuần tự, khám phá tuần tự.",
+"Vẽ sơ đồ thiết kế và bảng tích hợp.",
+"Thiết kế [..] tích hợp hai pha tại [..]."
+],
+"validity": [
+"Tăng kiểm soát thường đánh đổi tính khái quát.",
+"Liệt kê mối đe doạ cụ thể và cách xử lý.",
+"Mối đe doạ chính đến giá trị nội tại là [..]."
+],
+"rct": [
+"Vẫn có thể chệch do rơi rụng hoặc không tuân thủ.",
+"Trình bày sơ đồ luồng và phân tích theo ý định xử lý.",
+"Người tham gia được gán ngẫu nhiên theo [..]."
+],
+"sampling": [
+"Cỡ mẫu lớn không sửa được chệch chọn mẫu.",
+"Mô tả khung mẫu, tỷ lệ phản hồi và chệch không phản hồi.",
+"Mẫu [..] được chọn bằng [..], tỷ lệ phản hồi [..]%."
+],
+"prereg": [
+"Không cấm phân tích khám phá, chỉ yêu cầu phân biệt.",
+"Nêu mọi sai khác so với đăng ký.",
+"Giả thuyết và kế hoạch phân tích được đăng ký tại [..]."
+],
+"kmo": [
+"Nên xem cả MSA của từng biến.",
+"Loại hoặc giải thích biến có MSA thấp.",
+"KMO = [..]; Bartlett p [..]."
+],
+"parallel": [
+"Cần nêu số lần mô phỏng và phân vị.",
+"Đối chiếu với lý thuyết và khả năng diễn giải.",
+"Parallel analysis đề xuất [..] nhân tố."
+],
+"loading": [
+"Tải từ 0,40 đến 0,708 cân nhắc theo ảnh hưởng tới CR, AVE.",
+"Giải thích quyết định giữ hay bỏ.",
+"Tải chuẩn hoá từ [..] đến [..]."
+],
+"fornell": [
+"Nay thường dùng kèm HTMT.",
+"Báo cáo cả hai.",
+"Căn bậc hai AVE lớn hơn tương quan tương ứng."
+],
+"r2": [
+"R² thấp vẫn có giá trị nếu mục tiêu là ước lượng tác động.",
+"Nêu R² hiệu chỉnh và ý nghĩa thực tiễn.",
+"Mô hình giải thích [..]% phương sai."
+],
+"f2": [
+"Ngưỡng là quy ước chung.",
+"So với nghiên cứu cùng chủ đề.",
+"f² của [biến] = [..]."
+],
+"q2": [
+"Nhiều tác giả nay ưu tiên PLSpredict.",
+"Bổ sung RMSE so với mô hình tuyến tính.",
+"Q² = [..] > 0."
+],
+"robustse": [
+"Chọn cấp cụm theo thiết kế gán hoặc lấy mẫu.",
+"Dùng wild cluster bootstrap khi ít cụm.",
+"Sai số chuẩn theo cụm [..] ([..] cụm)."
+],
+"heckman": [
+"Nhạy với giả định phân phối chuẩn đồng thời.",
+"Biện minh biến loại trừ.",
+"Hệ số tỷ số Mills nghịch = [..]."
+],
+"logit": [
+"Hệ số tương tác không trực tiếp là tác động tương tác trên xác suất.",
+"Trình bày xác suất dự báo.",
+"OR = [..], tác động biên trung bình [..]."
+],
+"ardl": [
+"Kết quả nhạy với độ trễ và phương án hệ số chặn.",
+"Báo cáo chẩn đoán và CUSUM.",
+"F = [..] vượt cận trên tại mức [..]."
+],
+"granger": [
+"Biến thứ ba có thể tạo quan hệ.",
+"Dùng Toda–Yamamoto khi bậc tích hợp khác nhau.",
+"[X] Granger-gây [Y] ở độ trễ [..]."
+],
+"ittanalysis": [
+"Cho tác động của việc gán, không phải của việc thực sự nhận.",
+"Bổ sung CACE nếu tuân thủ thấp.",
+"Phân tích chính theo ý định xử lý."
+],
+"manip": [
+"Có thể đặt ở nghiên cứu thử để tránh ảnh hưởng.",
+"Báo cáo cỡ tác động và kiểm tra nhiễu.",
+"Thao tác thành công: t = [..], d = [..]."
+],
+"screening": [
+"Công cụ AI hỗ trợ xếp ưu tiên nhưng cần người quyết định.",
+"Báo cáo κ và cách giải quyết bất đồng.",
+"Hai người sàng lọc độc lập [..] bản ghi."
+],
+"grey": [
+"Chất lượng không đồng đều.",
+"Đánh giá chất lượng riêng.",
+"Tài liệu xám được [đưa vào/loại] vì [..]."
+],
+"i2": [
+"Nên báo cáo kèm τ² và khoảng dự báo.",
+"Giải thích dị biệt bằng biến điều tiết.",
+"I² = [..]%, τ² = [..]."
+],
+"coding": [
+"Mã hoá quy nạp, diễn dịch hoặc kết hợp.",
+"Kèm trích đoạn minh hoạ và codebook.",
+"Mã hoá theo hướng [..]."
+],
+"triangulation": [
+"Bất đồng giữa nguồn có thể là phát hiện.",
+"Bàn luận điểm không khớp.",
+"Dữ liệu được đối chiếu từ [..]."
+],
+"memberchecking": [
+"Không phù hợp mọi hệ hình.",
+"Nêu lý do dùng hoặc không dùng.",
+"Người tham gia được mời phản hồi về [..]."
+],
+"reflexivity": [
+"Là nguồn lực phân tích, không chỉ là hạn chế.",
+"Đưa ví dụ từ nhật ký nghiên cứu.",
+"Vị thế của người nghiên cứu là [..], ảnh hưởng đến [..]."
+],
+"ontology": [
+"Hiện thực phê phán tách thực tại và hiểu biết về nó.",
+"Nối bản thể luận với nhận thức luận và phương pháp.",
+"Nghiên cứu giả định [..]."
+],
+"epistemology": [
+"Khách quan luận, kiến tạo luận, chủ quan luận là các trục thường gặp.",
+"Giữ nhất quán với phương pháp.",
+"Nhận thức luận [..] dẫn đến [..]."
+],
+"harking": [
+"Khác với phân tích khám phá được khai báo trung thực.",
+"Chuyển phát hiện ngoài dự kiến sang mục khám phá.",
+"Phân tích sau đây mang tính khám phá."
+],
+"phacking": [
+"Gồm dừng thu mẫu tuỳ ý, chọn biến, loại dữ liệu.",
+"Công bố quy tắc dừng và mọi phép đo.",
+"Chúng tôi báo cáo mọi điều kiện, biến đo và dữ liệu bị loại."
+],
+"normality": [
+"Giả định thường áp lên phần dư, không phải từng biến.",
+"Dùng ước lượng vững hoặc bootstrap.",
+"Độ lệch và độ nhọn trong khoảng [..]."
+],
+"outlier": [
+"Lỗi nhập liệu khác với trường hợp hiếm nhưng thật.",
+"Chạy có và không có ngoại lai rồi báo cáo cả hai.",
+"[..] quan sát bị đánh dấu; kết luận không đổi."
+]
+};
 
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -179,15 +670,15 @@ const cite=t=>`${t[9]}. [Nguồn cho khái niệm “${t[1]}” — kiểm tra b
 function termCard(t,full){const fav=store.get('fav',[]).includes(t[0]);
  if(!full)return`<a class="card click" href="#tu-dien/${encodeURIComponent(t[0])}" style="display:block;text-decoration:none;color:inherit"><h3>${esc(t[1])} ${fav?'★':''}</h3><div>${esc(t[2])} · ${esc(t[3])}</div><span class="tag">${esc(G[t[4]]||t[4])}</span></a>`;
  const custom=store.get('terms',[]).some(x=>x[0]===t[0]);
- return`<div class="card"><span class="tag">${esc(G[t[4]]||t[4])}</span><h1>${esc(t[1])}</h1><div>${esc(t[2])} · ${esc(t[3])}</div><p>${esc(t[5])}</p>${t[6]?`<div class="f">${esc(t[6])}</div>`:''}${t[7]?`<h2>Ngưỡng / cách đọc</h2><p>${esc(t[7])}</p>`:''}${t[8]?`<h2>Bẫy phản biện</h2><p class="warn">${esc(t[8])}</p>`:''}<h2>Nguồn gốc</h2><p>${esc(t[9])}</p><div class="row"><button id="fav">${fav?'★ Bỏ lưu':'☆ Lưu'}</button><button id="cp">Chép ghi chú nguồn</button><a href="https://scholar.google.com/scholar?q=${encodeURIComponent(t[9]+' '+t[1])}" target="_blank" rel="noopener">Tìm bản gốc ↗</a>${custom?'<button id="del">Xoá</button>':''}</div></div><a href="#tu-dien">← Danh sách</a>`}
+ return`<div class="card"><span class="tag">${esc(G[t[4]]||t[4])}</span><h1>${esc(t[1])}</h1><div>${esc(t[2])} · ${esc(t[3])}</div><p>${esc(t[5])}</p>${t[6]?`<div class="f">${esc(t[6])}</div>`:''}${t[7]?`<h2>Ngưỡng / cách đọc</h2><p>${esc(t[7])}</p>`:''}${t[8]?`<h2>Bẫy phản biện</h2><p class="warn">${esc(t[8])}</p>`:''}${DETAIL[t[0]]?`<h2>Tranh luận và lưu ý</h2><p>${esc(DETAIL[t[0]][0])}</p><h2>Khi bị phản biện</h2><p>${esc(DETAIL[t[0]][1])}</p><h2>Mẫu câu viết trong bài</h2><div class="f">${esc(DETAIL[t[0]][2])}</div><p><button id="cs">Chép mẫu câu</button></p>`:''}<h2>Nguồn gốc</h2><p>${esc(t[9])}</p><div class="row"><button id="fav">${fav?'★ Bỏ lưu':'☆ Lưu'}</button><button id="cp">Chép ghi chú nguồn</button><a href="https://scholar.google.com/scholar?q=${encodeURIComponent(t[9]+' '+t[1])}" target="_blank" rel="noopener">Tìm bản gốc ↗</a>${custom?'<button id="del">Xoá</button>':''}</div></div><a href="#tu-dien">← Danh sách</a>`}
 
 PAGES['tu-dien']=(m,id)=>{
  const t=id&&allTerms().find(x=>x[0]===decodeURIComponent(id));
- if(t){m.innerHTML=termCard(t,true);$('#fav').onclick=()=>{const f=store.get('fav',[]);store.set('fav',f.includes(t[0])?f.filter(x=>x!==t[0]):[...f,t[0]]);route()};$('#cp').onclick=e=>copy(cite(t),e.target);const d=$('#del');if(d)d.onclick=()=>{if(d.dataset.sure){store.set('terms',store.get('terms',[]).filter(x=>x[0]!==t[0]));location.hash='tu-dien'}else{d.dataset.sure=1;d.textContent='Bấm lần nữa để xoá'}};return}
+ if(t){m.innerHTML=termCard(t,true);$('#fav').onclick=()=>{const f=store.get('fav',[]);store.set('fav',f.includes(t[0])?f.filter(x=>x!==t[0]):[...f,t[0]]);route()};const cs=$('#cs');if(cs)cs.onclick=e=>copy(DETAIL[t[0]][2],e.target);$('#cp').onclick=e=>copy(cite(t),e.target);const d=$('#del');if(d)d.onclick=()=>{if(d.dataset.sure){store.set('terms',store.get('terms',[]).filter(x=>x[0]!==t[0]));location.hash='tu-dien'}else{d.dataset.sure=1;d.textContent='Bấm lần nữa để xoá'}};return}
  m.innerHTML=`<h1>Từ điển</h1><input id="q" type="search" placeholder="Tìm: alpha, nội sinh, 中介…"><div class="row" style="margin:8px 0"><select id="g"><option value="">Mọi nhóm</option>${Object.entries(G).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}<option value="fav">★ Đã lưu</option></select></div><p class="mut" id="n"></p><div class="grid" id="l"></div>
  <details class="card" style="margin-top:14px"><summary>Thêm thuật ngữ, sao lưu</summary><div class="row">${field('a1','Tiếng Anh')}${field('a2','Tiếng Việt')}${field('a3','中文')}</div><label>Nhóm</label><select id="a4">${Object.entries(G).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select>${['Định nghĩa','Công thức','Ngưỡng','Bẫy phản biện','Nguồn'].map((x,i)=>field('a'+(i+5),x)).join('')}<p class="row"><button class="p" id="add">Thêm</button><button id="exp">Xuất JSON</button><label>Nhập JSON<input type="file" id="imp" accept=".json"></label></p></details>
  <details class="card"><summary>Từ viết tắt (${ABBR.length})</summary>${table(['Viết tắt','Đầy đủ'],ABBR.map(a=>a.map(esc)))}</details>`;
- const draw=()=>{const q=fold($('#q').value),g=$('#g').value,fav=store.get('fav',[]);const l=allTerms().filter(t=>(!g||(g==='fav'?fav.includes(t[0]):t[4]===g))&&(!q||fold(t.slice(0,6).join(' ')).includes(q)));$('#n').textContent=l.length+' thuật ngữ';$('#l').innerHTML=l.map(t=>termCard(t)).join('')};
+ const draw=()=>{const q=fold($('#q').value),g=$('#g').value,fav=store.get('fav',[]);const l=allTerms().filter(t=>(!g||(g==='fav'?fav.includes(t[0]):t[4]===g))&&(!q||fold([...t.slice(0,6),...(DETAIL[t[0]]||[])].join(' ')).includes(q)));$('#n').textContent=l.length+' thuật ngữ';$('#l').innerHTML=l.map(t=>termCard(t)).join('')};
  $('#q').oninput=$('#g').onchange=draw;draw();
  $('#add').onclick=()=>{const v=i=>$('#a'+i).value.trim();if(!v(1)||!v(5))return note('Cần tên tiếng Anh và định nghĩa.');store.set('terms',[...store.get('terms',[]),['u'+Date.now(),v(1),v(2),v(3),v(4),v(5),v(6),v(7),v(8),v(9)]]);route()};
  $('#exp').onclick=()=>download('so-tay-thuat-ngu.json',JSON.stringify({terms:store.get('terms',[]),fav:store.get('fav',[])},null,1));

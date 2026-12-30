@@ -13,6 +13,7 @@ html = f"""<!DOCTYPE html>
 <header><div class="brand"><b>Sổ Tay Nghiên Cứu</b><button id="th" aria-label="Đổi nền sáng/tối">◐</button></div><nav></nav></header>
 <main id="m"></main>
 <script>{read("data.js")}
+{read("detail.js")}
 {read("app.js")}</script>
 </body></html>
 """

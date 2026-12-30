@@ -66,6 +66,33 @@ validity|Internal / external validity|Giá trị nội tại / ngoại tại|内
 rct|Randomized controlled trial|Thử nghiệm ngẫu nhiên có đối chứng|随机对照试验|phi|Gán ngẫu nhiên để cân bằng nhiễu giữa các nhóm.||Báo cáo theo CONSORT.|Loại người sau phân nhóm làm mất ngẫu nhiên.|Fisher (1935); CONSORT
 sampling|Sampling methods|Phương pháp chọn mẫu|抽样方法|phi|Chọn mẫu xác suất hoặc phi xác suất từ tổng thể.|||Suy rộng từ mẫu thuận tiện.|Cochran (1977)
 prereg|Preregistration|Đăng ký trước|预注册|phi|Công bố giả thuyết và kế hoạch phân tích trước khi xem dữ liệu.||OSF, AsPredicted.|Đổi giả thuyết sau khi thấy kết quả (HARKing).|Nosek et al. (2018), PNAS
+kmo|Kaiser-Meyer-Olkin|Chỉ số KMO|KMO检验|sem|Mức phù hợp của dữ liệu cho phân tích nhân tố.||≥ 0,60 tối thiểu; ≥ 0,80 tốt.|KMO cao không bảo đảm cấu trúc nhân tố đúng.|Kaiser (1974), Psychometrika
+parallel|Parallel analysis|Phân tích song song|平行分析|sem|Chọn số nhân tố bằng cách so trị riêng với dữ liệu ngẫu nhiên.||Giữ nhân tố có trị riêng lớn hơn dữ liệu ngẫu nhiên.|Quy tắc eigenvalue > 1 thường giữ thừa nhân tố.|Horn (1965), Psychometrika
+loading|Factor loading|Hệ số tải nhân tố|因子载荷|sem|Độ mạnh quan hệ giữa chỉ báo và nhân tố.||≥ 0,708 (PLS-SEM); EFA thường xem từ 0,40.|Xoá biến máy móc theo ngưỡng.|Hair et al. (2022)
+fornell|Fornell-Larcker criterion|Tiêu chí Fornell-Larcker|Fornell-Larcker准则|sem|Căn bậc hai AVE lớn hơn tương quan với khái niệm khác.|√AVEᵢ > |rᵢⱼ||Đạt trên mọi cặp.|Kém nhạy khi tải các chỉ báo gần bằng nhau.|Fornell & Larcker (1981), JMR
+r2|Coefficient of determination|Hệ số xác định R²|决定系数|eco|Tỷ lệ phương sai biến phụ thuộc được mô hình giải thích.|R² = 1 − SSE/SST|Đọc theo chuẩn của lĩnh vực.|Chạy theo R² cao bằng cách thêm biến.|Wooldridge (2019)
+f2|Effect size f²|Cỡ tác động f²|f²效应量|stat|Đóng góp của một biến dự báo vào R².|f² = (R²ᵢ − R²ₑ)/(1 − R²ᵢ)|0,02 nhỏ; 0,15 vừa; 0,35 lớn.|Tác động điều tiết thường rất nhỏ so với thang này.|Cohen (1988)
+q2|Stone-Geisser Q²|Chỉ số dự báo Q²|Q²预测相关性|sem|Khả năng dự báo của mô hình bằng kỹ thuật blindfolding.||Q² > 0.|Không thay cho kiểm tra ngoài mẫu như PLSpredict.|Stone (1974); Geisser (1975)
+robustse|Cluster-robust standard errors|Sai số chuẩn theo cụm|聚类稳健标准误|eco|Sai số chuẩn cho phép phụ thuộc trong cùng cụm.||Cần đủ số cụm.|Ít cụm làm kiểm định quá lạc quan.|Cameron & Miller (2015), JHR
+heckman|Heckman selection|Hiệu chỉnh chọn mẫu Heckman|Heckman选择模型|eco|Sửa chệch do mẫu được chọn không ngẫu nhiên.|λ = φ(Zγ)/Φ(Zγ)|Cần biến loại trừ ở phương trình chọn.|Không có biến loại trừ thì dễ đa cộng tuyến.|Heckman (1979), Econometrica
+logit|Logistic regression|Hồi quy logistic|逻辑回归|eco|Mô hình cho biến phụ thuộc nhị phân.|ln[p/(1−p)] = Xβ|Báo cáo tác động biên bên cạnh odds ratio.|Đọc odds ratio như tỷ số rủi ro.|Hosmer et al. (2013)
+ardl|ARDL bounds test|Kiểm định đường bao ARDL|ARDL边界检验|eco|Kiểm tra quan hệ dài hạn khi các chuỗi I(0) hoặc I(1).||So F với cận dưới và cận trên.|Không dùng khi có chuỗi I(2).|Pesaran, Shin & Smith (2001)
+granger|Granger causality|Nhân quả Granger|格兰杰因果|eco|Quá khứ của X giúp dự báo Y.||Phụ thuộc số độ trễ.|Đây là khả năng dự báo, không phải nhân quả cấu trúc.|Granger (1969), Econometrica
+ittanalysis|Intention-to-treat|Phân tích theo ý định xử lý|意向性分析|phi|Phân tích theo nhóm được gán, bất kể có tuân thủ không.||Báo cáo kèm mức tuân thủ.|Chỉ phân tích người tuân thủ làm mất cân bằng ngẫu nhiên.|CONSORT
+manip|Manipulation check|Kiểm tra thao tác|操纵检验|phi|Xác nhận thao tác thực sự thay đổi biến dự định.||Khác biệt rõ giữa các nhóm.|Câu hỏi kiểm tra có thể gợi ý giả thuyết.|Perdue & Summers (1986), JMR
+screening|Screening|Sàng lọc tài liệu|文献筛选|slr|Đánh giá bản ghi theo tiêu chí qua tiêu đề, tóm tắt rồi toàn văn.||Nên có hai người độc lập.|Sửa tiêu chí giữa chừng mà không báo cáo.|Page et al. (2021)
+grey|Grey literature|Tài liệu xám|灰色文献|slr|Tài liệu ngoài xuất bản thương mại: báo cáo, luận án, kỷ yếu.||Nêu rõ có đưa vào hay không.|Loại bỏ làm tăng thiên lệch công bố.|Adams et al. (2017), IJMR
+i2|I² heterogeneity|Chỉ số dị biệt I²|I²异质性|slr|Tỷ lệ biến thiên giữa nghiên cứu không do ngẫu nhiên lấy mẫu.|I² = max(0,(Q−df)/Q)|25/50/75% thường gọi thấp, vừa, cao.|I² không cho biết độ lớn dị biệt tuyệt đối.|Higgins et al. (2003), BMJ
+coding|Qualitative coding|Mã hoá định tính|质性编码|qual|Gắn nhãn đoạn dữ liệu để tổ chức và phân tích.||Lưu codebook và nhật ký quyết định.|Đếm mã thay cho diễn giải.|Saldaña (2021)
+triangulation|Triangulation|Tam giác đạc|三角验证|qual|Đối chiếu nhiều nguồn, phương pháp hoặc người phân tích.||Nêu rõ loại tam giác đạc.|Coi kết quả khác nhau là lỗi.|Denzin (1978)
+memberchecking|Member checking|Kiểm tra lại với người tham gia|成员核查|qual|Đưa diễn giải cho người tham gia phản hồi.||Mô tả đã gửi gì và xử lý ra sao.|Coi đồng ý là bằng chứng đúng.|Lincoln & Guba (1985)
+reflexivity|Reflexivity|Tính phản thân|反身性|qual|Xem xét ảnh hưởng của người nghiên cứu lên dữ liệu và diễn giải.||Viết cụ thể, gắn với quyết định.|Một đoạn tiểu sử chung chung.|Finlay (2002)
+ontology|Ontology|Bản thể luận|本体论|phi|Giả định về bản chất thực tại.||||Burrell & Morgan (1979)
+epistemology|Epistemology|Nhận thức luận|认识论|phi|Giả định về cách tri thức được tạo ra và biện minh.||||Crotty (1998)
+harking|HARKing|Đặt giả thuyết sau khi biết kết quả|事后假设|phi|Trình bày giả thuyết hậu nghiệm như giả thuyết tiên nghiệm.||Tách rõ phân tích khẳng định và khám phá.|Làm sai tỷ lệ dương tính giả.|Kerr (1998), PSPR
+phacking|p-hacking|Săn giá trị p|P值操纵|stat|Thử nhiều cách phân tích đến khi đạt ý nghĩa.||Đăng ký trước, báo cáo mọi phân tích.|p sát 0,05 hàng loạt gây nghi ngờ.|Simmons et al. (2011), Psychological Science
+normality|Normality|Phân phối chuẩn|正态性|stat|Giả định về phân phối của phần dư hoặc biến.||Xem Q-Q plot cùng skew, kurtosis.|Mẫu lớn làm kiểm định chuẩn luôn bác bỏ.|Kline (2016)
+outlier|Outliers|Giá trị ngoại lai|异常值|stat|Quan sát khác xa phần còn lại.||Cook's D, Mahalanobis, |z| > 3.|Xoá ngoại lai để đạt kết quả mong muốn.|Aguinis et al. (2013), ORM
 `.trim().split('\n').map(l=>{
  // công thức có thể chứa "|" nên tách từ hai đầu
  const p=l.split('|'),head=p.slice(0,6),tail=p.slice(-3);
