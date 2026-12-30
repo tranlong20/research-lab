@@ -8,6 +8,7 @@ html = f"""<!DOCTYPE html>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Sổ Tay Nghiên Cứu</title>
+<meta name="claude:search" content="Sổ tay phương pháp nghiên cứu khoa học bằng tiếng Việt: từ điển thuật ngữ, bài học, tra cứu tạp chí từ file CSV, công cụ tính cỡ mẫu, PRISMA, DAG và mô phỏng.">
 <style>{read("style.css")}</style></head><body>
 <header><div class="brand"><b>Sổ Tay Nghiên Cứu</b><button id="th" aria-label="Đổi nền sáng/tối">◐</button></div><nav></nav></header>
 <main id="m"></main>
